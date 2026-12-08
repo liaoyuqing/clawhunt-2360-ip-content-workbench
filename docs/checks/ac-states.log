@@ -1,0 +1,10 @@
+AC	ITEM	EXPECTED	ACTUAL	EVIDENCE
+STEP	step-1-project-info	项目信息表单可见	1 个标题输入	docs/screenshots/step-1-project-info.png
+STEP	step-2-guest-auth	3 张嘉宾授权卡	3 张	docs/screenshots/step-2-guest-auth.png
+STEP	step-3-recording-upload	录音上传区与提交区可见	1 个上传卡片	docs/screenshots/step-3-recording-upload.png
+AC1	start-button-disabled	true	true	docs/screenshots/ac1-start-disabled-missing-list.png
+AC1	missing-guests-text	谢青禾 列出缺失授权范围/有效期/扫描件	谢青禾 缺失：授权范围、有效期、授权书扫描件	docs/screenshots/ac1-start-disabled-missing-list.png
+AC1	start-hint	缺失嘉宾：谢青禾	缺失嘉宾：谢青禾	docs/screenshots/ac1-start-disabled-missing-list.png
+AC2	AUDIO_TOO_LONG-message	录音超过 4 小时	AUDIO_TOO_LONG 录音超过 4 小时	docs/screenshots/ac2-audio-too-long.png
+AC2	UNSUPPORTED_FORMAT-message	不支持的音频格式	UNSUPPORTED_FORMAT 不支持的音频格式	docs/screenshots/ac2-unsupported-format.png
+UPLOAD	progress-and-retry	重试日志出现且进度可读	14% 状态：失败分片重试中 当前分片：第 2 / 7 片 已完成分片：1 / 7 自动重试次数：2 上传会话：up_0001 | 第 2 片第 1 次重试（分片写入失败） 第 2 片第 2 次重试（分片写入失败）	docs/screenshots/upload-progress-with-retry.png

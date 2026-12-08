@@ -1,0 +1,37 @@
+{
+  "name": "clawhunt-2360-ip-content-workbench",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "IP content assistant workbench page: create content project, register guest authorizations, upload recording (mock API).",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "demo:audio": "node scripts/make-demo-assets.mjs",
+    "evidence": "node scripts/capture.mjs",
+    "evidence:video": "node scripts/record-ac4.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.1",
+    "tdesign-react": "1.19.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.1",
+    "@types/react": "18.3.27",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "5.2.0",
+    "jsdom": "26.1.0",
+    "playwright-core": "1.65.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "3.2.7"
+  }
+}

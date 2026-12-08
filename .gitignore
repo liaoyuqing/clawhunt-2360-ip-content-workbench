@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.evidence-tmp/
+*.log
+!docs/checks/*.log
+coverage/
